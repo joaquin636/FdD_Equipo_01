@@ -54,6 +54,4 @@ Esta carpeta reúne publicaciones utilizadas en la ficha OPI para contextualizar
 - **Aporte para ÑawiSense:** permite comparar una ayuda basada en un punto de proximidad con el chaleco, que utiliza tres zonas de detección y tres motores vibradores.
 - **Enlace:** https://www.uarm.edu.pe/noticia/radio-nacional-destaca-proyecto-de-estudiantes-de-ingenieria-industrial-uarm/
 
-## Nota sobre los archivos PDF
 
-La carpeta de trabajo mostrada por el equipo contiene cinco archivos con nombres genéricos `ArtículoCientífico_01.pdf` a `ArtículoCientífico_05.pdf`. La ficha OPI identifica tres artículos científicos y tres fuentes institucionales/de divulgación en esta sección. Revisar los PDF para determinar a qué referencia corresponde cada archivo y actualizar sus nombres si es necesario.

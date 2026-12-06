@@ -26,6 +26,4 @@ Esta carpeta contiene trabajos académicos incluidos en la ficha OPI de ÑawiSen
 - **Aporte para ÑawiSense:** permite comparar la integración de sensores y conectividad en un dispositivo corporal. ÑawiSense incorpora sensores ultrasónicos, módulos complementarios y una página web local mediante Wi-Fi.
 - **Enlace:** https://dspace.ups.edu.ec/handle/123456789/30245
 
-## Archivos PDF
 
-En las capturas del repositorio aparecen `Nombre de Tesis 1.pdf`, `Nombre de Tesis 2.pdf` y `Nombre de Tesis 3.pdf`. Se recomienda renombrarlos con títulos breves y descriptivos una vez que se compruebe que cada PDF corresponde a las tesis enumeradas arriba.
