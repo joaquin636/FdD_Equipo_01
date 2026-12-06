@@ -26,6 +26,3 @@ Esta carpeta reúne tres documentos de patente citados en la ficha OPI de ÑawiS
 - **Aporte para ÑawiSense:** aporta un antecedente de integración de sensores y procesamiento en una solución portátil para personas con discapacidad visual, aunque utiliza una configuración de comunicación y componentes diferente.
 - **Enlace:** https://patents.google.com/patent/EP3924873A1/en
 
-## Archivos PDF
-
-En las capturas del equipo aparecen los archivos `UK1231244C1.pdf`, `US1234567B2.pdf` y `US7654321B1.pdf`. Sus nombres no coinciden con los números de patente citados en la ficha OPI. Antes de subirlos como estas tres referencias, verificar la portada y el número de publicación de cada PDF. Si son archivos de otras patentes, deben corregirse los nombres y las descripciones.
