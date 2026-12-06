@@ -24,6 +24,3 @@ Esta carpeta reúne tres soluciones comerciales citadas en la ficha OPI de Ñawi
 - **Aporte para ÑawiSense:** representa un enfoque de guiado físico de la trayectoria. ÑawiSense, en cambio, comunica alertas mediante vibraciones y no dirige físicamente el desplazamiento.
 - **Enlace:** https://www.glidance.io/
 
-## Archivos PDF
-
-En las capturas del repositorio aparecen `Brochure Producto 1.pdf`, `Brochure Producto 2.pdf` y `Brochure Producto 3.pdf`. Verificar cuál corresponde a WeWALK, NOA y Glide, respectivamente, y renombrar los PDF con el nombre del producto para facilitar su identificación.
