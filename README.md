@@ -528,38 +528,34 @@ actividades de la sociedad.
 
 ------------------------------------------------------------------------
 
+
 ## 📸 Fotografía del equipo
 
-![Equipo 01 - ÑawiSense](Recursos/Im%C3%A1genes/Equipo01_NawiSense.webp)
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="Recursos/Imagenes/FotoGrupal.png" width="700" alt="Fotografía grupal del Equipo 01 - ÑawiSense">
+    </td>
+  </tr>
+</table>
 
-*Figura 1. Integrantes del Equipo 01 durante la presentación del
-proyecto ÑawiSense.*
+<p align="center">
+  <em>Figura 1. Integrantes del Equipo 01 durante la presentación del proyecto ÑawiSense.</em>
+</p>
 
-------------------------------------------------------------------------
+---
 
 ## 👥 Integrantes del equipo
 
-  -----------------------------------------------------------------------
-  Nombre                  Rol                     Intereses
-  ----------------------- ----------------------- -----------------------
-  **Juan Manuel Tordoya   Líder del equipo        Innovación social,
-  Cardicelis**                                    sostenibilidad
+| **Foto** | **Nombre** | **Rol** | **Intereses** |
+| :---: | :--- | :--- | :--- |
+| <img src="Recursos/Imagenes/FotoJuan.png" width="120" alt="Juan"> | **Juan Manuel Tordoya Cardicelis** | Líder del equipo | Innovación social, sostenibilidad |
+| <img src="Recursos/Imagenes/FotoSharlene.png" width="120" alt="Sharlene"> | **Sharlene Angela Acrota Granados** | Responsable de investigación | Gestión ambiental, desarrollo comunitario |
+| <img src="Recursos/Imagenes/FotoYanella.png" width="120" alt="Yanella"> | **Yanella Sthefhany Salcedo Siguas** | Diseñadora | Diseño de prototipos, creatividad aplicada |
+| <img src="Recursos/Imagenes/FotoDaniela.png" width="120" alt="Daniela"> | **Daniela del Pilar Cadillo Chavez** | Desarrolladora de propuestas | Generar ideas, evaluar propuestas y plantear mejoras |
+| <img src="Recursos/Imagenes/FotoJoaquin.png" width="120" alt="Joaquín"> | **Ray Joaquín Mayta Quiñonez** | Programador - Modelador | Programación, análisis de datos y simulación |
 
-  **Sharlene Angela       Responsable de          Gestión ambiental,
-  Acrota Granados**       investigación           desarrollo comunitario
-
-  **Yanella Sthefhany     Diseñadora              Diseño de prototipos,
-  Salcedo Siguas**                                creatividad aplicada
-
-  **Daniela del Pilar     Desarrolladora de       Generar ideas, evaluar
-  Cadillo Chavez**        propuestas              propuestas y plantear
-                                                  mejoras
-
-  **Ray Joaquín Mayta     Programador - Modelador Programación, análisis
-  Quiñonez**                                      de datos y simulación
-  -----------------------------------------------------------------------
-
-------------------------------------------------------------------------
+---
 
 ## 📌 Resumen final
 
