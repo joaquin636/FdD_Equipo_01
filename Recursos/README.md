@@ -17,6 +17,3 @@ Cada subcarpeta incluye un `README.md` con la descripción de las fuentes, su re
 
 Los documentos PDF originales deben guardarse en la subcarpeta correspondiente. Antes de asociar un PDF con una referencia, comprobar que el título, autor o entidad y año coincidan. Los nombres genéricos de los PDF no permiten identificar por sí solos su contenido.
 
-## Criterio de organización
-
-Los resúmenes incluidos en los README se han preparado a partir de la ficha OPI de ÑawiSense. No se han completado datos que no aparecen en esa ficha ni se atribuyen a ÑawiSense los resultados reportados por otros autores.
